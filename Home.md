@@ -18,9 +18,8 @@ Dazu gehört dann auch (nach den erklärten Zielen der AKMI) die Dokumentation z
    - Möglichkeitsbeschreibung zur Zusammenführung verschiedener kartographischer Basisdatensätze <br/>
    (z.B. mittels Mapnik?) sowie 
    - Dokumentation der diversen Datenquellen (mit detaillierten praktischen Infos zur Datenquelle wie z.B. Aktualisierungszeitraum, Abgedeckter Bereich, Besonderheiten der Datenquelle, etc..)
-   - Dokumentation zu dem konzipierten (bzw. dann vielleicht auch schon implementierten) "System zur fortlaufenden Aktualisierung" der Renderings mittels Systemprogrammierung (Shell üder Python)
-
-.. in Form einer übersichtlichen HTML-Seite anzufertigen.
+   - Dokumentation zu dem konzipierten (bzw. dann vielleicht auch schon implementierten) "System zur fortlaufenden Aktualisierung" der Renderings mittels Systemprogrammierung (Shell üder Python) <br/>
+- in Form einer übersichtlichen HTML-Seite anzufertigen.
 
 ### Lose Themensammlung
 
