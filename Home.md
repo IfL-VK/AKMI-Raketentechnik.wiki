@@ -13,13 +13,14 @@ Dazu gehört dann auch (nach den erklärten Zielen der AKMI) die Dokumentation z
 - Bitmap-Tiles auf Basis vorgefilterter OSM-Teilmengen (Regionen, Flüsse, etc.) in verschiedenen Projektionen
 - evtl. Geometrien auf Basis vorgefilterter OSM-Teilmengen (Shapefiles, GeoJSON, etc.)
 - Stile für das Rendering mittels  Mapnik (TileMill und/oder über Mapnik XML)
-- Schriftliche Zusammenfassung des neuestens Wissensstands im AKMI über
-   - verfügbare OSM-Tools mit Kenntnis über Einsatzzwecke
-   -- Möglichkeiten zur Zusammenführung verschiedener kartographischer Basisdatensätze 
-      (z.B. mittels Mapnik?) sowie die Dokumentation der diversen Datenquellen (mit detaillierten praktischen Infos zur Datenquelle wie z.B. Aktualisierungszeitraum, Abgedeckter Bereich, Besonderheiten der Datenquelle, etc..)
-   -- das erdachte/implementierte System zur fortlaufenden Aktualisierung der Renderings (Systemprogrammierung: Shell üder Python)
+- Schriftliche Zusammenfassung des neuestens Wissensstands im AKMI, speziell über
+   - die erlernte und generell verfügbare OSM-Tools mit Kurzinfo über deren Einsatzzwecke
+   - Möglichkeitsbeschreibung zur Zusammenführung verschiedener kartographischer Basisdatensätze <br/>
+   (z.B. mittels Mapnik?) sowie 
+   - Dokumentation der diversen Datenquellen (mit detaillierten praktischen Infos zur Datenquelle wie z.B. Aktualisierungszeitraum, Abgedeckter Bereich, Besonderheiten der Datenquelle, etc..)
+   - Dokumentation zu dem konzipierten (bzw. dann vielleicht auch schon implementierten) "System zur fortlaufenden Aktualisierung" der Renderings mittels Systemprogrammierung (Shell üder Python)
 
-im Umfang zur in Form einer übersichtlichen HTML-Seite anzufertigen.
+.. in Form einer übersichtlichen HTML-Seite anzufertigen.
 
 ### Lose Themensammlung
 
