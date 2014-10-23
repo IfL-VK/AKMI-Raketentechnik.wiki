@@ -47,3 +47,4 @@ Dazu gehört dann auch (nach den erklärten Zielen der AKMI) die Dokumentation z
 * Schummerung - was geht mit GDAL und Mapnik?
 * NaturalEarth für die oberen Ebenen (Vektor, DGM). Detailliertere Geländemodelle? Übergang? Maßstabsebenen?
 * Erfahrungen Sebastian L? (klang so)
+* Multiscale mapping design?, see @[ScaleMaster](http://www.personal.psu.edu/cab38/ScaleMaster/)
