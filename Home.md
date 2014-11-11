@@ -31,6 +31,11 @@ Dazu gehört dann auch (nach den erklärten Zielen der AKMI) die Dokumentation z
 * Kurze Einführung in Systemprogrammierung mit Shell oder Python zur fortlaufenden Aktualisierung der Tiles
 * ...
 
+### Quellen
+
+Blogbeitrag über Schummerung mit Mapnik und CartoCSS (via Tile Mill)
+"This works in the development version of TileMill which is leveraging the [raster-colorizer](https://github.com/mapnik/mapnik/wiki/RasterColorizer), a functionality added to Mapnik by the Koordinates team." [Link zum Artikel](https://www.mapbox.com/blog/tilemill-raster-colorizer/#sts=TileMill%20Colorization)
+
 ### Installationsempfehlung
 
 * Ubuntu 14.04.1 LTS auf euren Laptops
