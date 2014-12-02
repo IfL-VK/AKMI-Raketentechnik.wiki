@@ -21,17 +21,15 @@ Dazu gehört dann auch (nach den erklärten Zielen der AKMI) die Dokumentation z
    - Dokumentation zu dem konzipierten (bzw. dann vielleicht auch schon implementierten) "System zur fortlaufenden Aktualisierung" der Renderings mittels Systemprogrammierung (Shell üder Python) <br/>
 - in Form einer übersichtlichen HTML-Seite anzufertigen.
 
-### Lose Themensammlung
+### Themensammlung
 
-* Vorstellung von Mapnik XML Stylefiles / Vorstellung der Ausdrucksmöglichkeiten dieser <br/>
-  Hintergrund: Mapnik XML Stylefiles könenn mithilfe von TileMill erstellt werden, eventuell sind die Ausdrucksmöglichkeiten von Mapnik XML Stylefiles jedoch größer.)
 * Mapnik Rendering Engine - Nutzungshinweise
 * Recherche und Kurzvorstellung zu Webserver Setups (Caching, Best Practices?)
 * Recherche und Kurzvorstellung zu den diversen verfügbaren/offenen Quellen kartographischer Basisdaten
 * Kurze Einführung in Systemprogrammierung mit Shell oder Python zur fortlaufenden Aktualisierung der Tiles
 * ...
 
-### Quellen
+#### Weitere Quellen
 
 Blogbeitrag über Schummerung mit Mapnik und CartoCSS (via Tile Mill)
 "This works in the development version of TileMill which is leveraging the [raster-colorizer](https://github.com/mapnik/mapnik/wiki/RasterColorizer), a functionality added to Mapnik by the Koordinates team." [Link zum Artikel](https://www.mapbox.com/blog/tilemill-raster-colorizer/#sts=TileMill%20Colorization)
@@ -53,3 +51,7 @@ Blogbeitrag über Schummerung mit Mapnik und CartoCSS (via Tile Mill)
 * NaturalEarth für die oberen Ebenen (Vektor, DGM). Detailliertere Geländemodelle? Übergang? Maßstabsebenen?
 * Erfahrungen Sebastian L? (klang so)
 * Multiscale mapping design?, see @[ScaleMaster](http://www.personal.psu.edu/cab38/ScaleMaster/)
+
+#### Malte
+* Vorstellung von Mapnik XML Stylefiles / Vorstellung der Ausdrucksmöglichkeiten dieser <br/>
+  Hintergrund: Mapnik XML Stylefiles könenn mithilfe von TileMill erstellt werden, eventuell sind die Ausdrucksmöglichkeiten von Mapnik XML Stylefiles jedoch größer.)
