@@ -1,11 +1,12 @@
 # Dokumentation
 
-## Ziel:
+## Spontan formulierte Ziele:
 
  * Ein WMS aufsetzen nach eigenem Kartenstil aufsetzen - [Check!] 12.05
- * MB Tiles Server aufsetzen ..
- * Terminal basierte Generierung von Mapnik XML Stylefiles
- * Dateiverzeichnisstruktur für CartoCSS und Shapefiles einrichten
+ * MB Tiles Server aufsetzen - [Check!] 15.35
+ * Terminal basierte Generierung von Mapnik XML Stylefiles - In progress
+ * Dateiverzeichnisstruktur für CartoCSS und Shapefiles einrichten - 
+ * .. 
 
 ## Einstieg
 
@@ -14,15 +15,6 @@
  * package.json - verifizierbar
  * linux - terminal und unix crash kurs
  * git - this
- * geoserver - weboberfläche, WFS
-
-### Node Modules
-
- * carto - node library mapnik stylesheet compiler (can convert tilemole project file: .mml)
- * millstone - middleware for map styles and datasources
- * osm2shp - java tool to convert osm data to shapefile
- * landspeed - node http server and mapnik renderer ? (XMLs + Shapes)
- * TileMill - gui to edit cartocss
 
 ## Goals achieved
 
@@ -31,14 +23,15 @@
  * Looked at CartoCSS language and filters
  * Looked at Mapnik XML Stylefile - combines datasources Layer & Style
  * Started to write overview on dataformats (of interest for us)
- * Generate some maps
+ * Sketch of production Pipelin
+ * Introduction to set of available toolse
  * ..
 
 ## Open goals
 
- * Setup server
+ * Setup VM
  * Write ifl base style in cartocss to be used in some generic web-application
- * 
+ * Write list of more base map styles
 
 ## Dataformats
 
