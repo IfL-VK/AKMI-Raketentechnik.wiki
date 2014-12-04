@@ -20,6 +20,9 @@ List of stuff we <3
  
  * [DeepaMehta](http://www.deepamehta.de)
 
+## Golang
+
+ * [Hugo](http://gohugo.io/)
 
 
 
