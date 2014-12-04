@@ -10,7 +10,7 @@
 
 ## Einstieg
 
- * node - javascript runtime environment
+ * Node.js - javascript runtime environment [Install Node on Ubuntu](http://howtonode.org/how-to-install-nodejs)
  * npm install - node package manager
  * package.json - verifizierbar
  * linux - terminal und unix crash kurs
