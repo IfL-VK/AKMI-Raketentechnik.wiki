@@ -12,6 +12,7 @@ List of stuff we <3
 ## PHP
 
  * [Yii](http://www.yiiframework.com/)
+ * [CakePHP](http://cakephp.org/)
  * [Drupal](http://www.drupal.org)
  * [Wordpress](http://www.wordpress.org)
 
