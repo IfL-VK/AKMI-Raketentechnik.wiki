@@ -13,7 +13,13 @@ Import layers: Make sure your projection is set on every layer, otherwise the la
 
 ### Export
 
-Export > Mapnik XML File
+"Export" > "Mapnik XML File"
+
+### Startup server with your exported Mapnik XML file
+
+`./server.js ../../Downloads/LeipzigProject.xml`
+
+For more, see [WMS Server mit node.js](https://github.com/IfL-VK/AKMI-Raketentechnik/wiki/WMS-Server-mit-node.js)
 
 ### Caveats
 
