@@ -23,14 +23,14 @@
  * Looked at CartoCSS language and filters
  * Looked at Mapnik XML Stylefile - combines datasources Layer & Style
  * Started to write overview on dataformats (of interest for us)
- * Sketch of production Pipelin
- * Introduction to set of available toolse
+ * Sketch of production Pipeline
+ * Introduction to set of available tools
  * ..
 
 ## Open goals
 
  * Setup VM
- * Write ifl base style in cartocss to be used in some generic web-application
+ * Write ifl base style in cartoCss to be used in some generic web-application
  * Write list of more base map styles
 
 ## Dataformats
