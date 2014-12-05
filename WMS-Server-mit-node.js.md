@@ -18,7 +18,7 @@ Bei Installationsproblemen:
 
 Es liegt eine shape file namens `world_latlon.shp` im Ordner `landspeed.js/demo/data`.
 
-**Server starten und HTML Datei (inkl. mapping library):**
+**Server starten und HTML Datei (inkl. mapping library) aufrufen:**
 
 Im Verzeichnis `/landspeed.js` folgendende Befehlskette:
 
