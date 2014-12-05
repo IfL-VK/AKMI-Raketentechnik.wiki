@@ -1,6 +1,6 @@
-# Aufsetzen eines WMS Servers mit Hilfe von node.js
+# Aufsetzen eines WMS Servers mit Hilfe von node.js + mapnik
 
-## Setup (node + landspeed.js)
+## Setup (node, mapnik + landspeed.js)
 
 * [Install Node on Ubuntu](http://howtonode.org/how-to-install-nodejs)
 * `git clone https://github.com/mapbox/landspeed.js.git`
@@ -14,9 +14,13 @@ Bei Installationsproblemen:
 
 ## Usage
 
-Eine Demo zum Einstieg.
+**Eine Demo zum Einstieg.**
 
 Es liegt eine shape file namens `world_latlon.shp` im Ordner `landspeed.js/demo/data`.
+
+**Server starten und HTML Datei (inkl. mapping library):**
+
+Im Verzeichnis `/landspeed.js` folgendende Befehlskette:
 
 `xdg-open demo/leaflet.html && ./server.js demo/world_latlon.xml`
 
