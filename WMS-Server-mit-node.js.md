@@ -30,7 +30,8 @@ Im Verzeichnis `/landspeed.js` folgendende Befehlskette:
 
 ### tilemill + landspeed.js
 
-* tilemill starten, Projekt anlegen, Daten reinladen, Styling 
+* tilemill starten, Projekt anlegen, Daten reinladen
+* Layout der Karte [siehe Styling with TileMill](https://github.com/IfL-VK/AKMI-Raketentechnik/wiki/Styling-with-TileMill-for-WMS-(Landspeed)) 
 * Export als `Mapnik XML`
 * Übergabe der exportierten Mapnik XML an: `server.js <MapnikFile>`
 
