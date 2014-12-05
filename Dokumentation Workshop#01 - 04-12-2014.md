@@ -1,4 +1,4 @@
-# Dokumentation
+# Workshop#01 - 04-12-2014
 
 ## Spontan formulierte Ziele:
 
@@ -25,7 +25,8 @@
  * Started to write overview on dataformats (of interest for us)
  * Sketch of production Pipeline
  * Introduction to set of available tools
- * ..
+ * WMS Server [Doku](https://github.com/IfL-VK/AKMI-Raketentechnik/wiki/WMS-Server-mit-node.js)
+ * Styling mit TileMill für landspeed.js [Doku](https://github.com/IfL-VK/AKMI-Raketentechnik/wiki/Styling-with-TileMill-for-WMS-(Landspeed))
 
 ## Open goals
 
