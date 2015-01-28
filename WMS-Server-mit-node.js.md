@@ -9,7 +9,7 @@
 
 Bei Installationsproblemen:
 
-* node Version checken, ggf. Upgrade
+* Version checken: `node -v` , ggf. Upgrade
 * ..
 
 ## Usage
