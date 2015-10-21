@@ -29,7 +29,12 @@
 ## LEIKA
 - PHP, CakePHP, MySQL, HTML, CSS
 
-List of stuff we <3
+## DvEW Web Experiments
+- Backend: DM4, Neo4J, JaxRS
+- Frontend: JS, D3, Leaflet, RequireJS
+
+
+##List of stuff we <3
 
 ## Python
 
