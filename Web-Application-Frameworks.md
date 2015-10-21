@@ -24,6 +24,11 @@
 ## Wanderungsdatenbank
 - Postgres, PHP, MySQL, HTML
 
+## LeafletCreatJSLayer
+
+## LEIKA
+- PHP, CakePHP, MySQL, HTML, CSS
+
 List of stuff we <3
 
 ## Python
