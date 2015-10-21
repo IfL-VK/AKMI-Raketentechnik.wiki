@@ -1,3 +1,29 @@
+# List of technological stacks of IfL applications:
+
+## tambora.org (v1)
+- yii (v1.1)
+- PostgreSQL, PostGIS
+- jquery, Angular, HTML, CSS
+
+## tambora dev (v.2)
+- yii (2.0.x)
+- PostrgreSQL, PostGIS
+- JQueryUI, Angular, HTML, CSS
+
+## MS Wissenschaft
+- omoa (standalone frontend application, map generation, AS3)
+- Adobe AIR, Starling Framework
+
+## Hin und Weg
+- Apache, CakePHP, PHP(5.2), MySQL, HTML, CSS, ImageMaps
+- UMN Mapserver Mapscript (declarative map language)
+
+## Europe in maps / Siedlungsatlas
+- omao, Flash
+
+## Wanderungsdatenbank
+- Postgres, PHP, MySQL, HTML
+
 List of stuff we <3
 
 ## Python
